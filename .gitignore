@@ -1,0 +1,6 @@
+# generated during builds
+**/build/photos*.json
+**/build/osrm-cache/
+**/build/*.svg
+**/build/map-legs*.json
+*.bin

@@ -1,0 +1,98 @@
+{
+    "farmvillage":  {
+                        "lat":  14.6573415,
+                        "lng":  101.4577723,
+                        "label":  "Khao Yai Farm Village"
+                    },
+    "banmai":  {
+                   "lat":  14.6971857,
+                   "lng":  101.4101861,
+                   "label":  "บ้านไม้ชายน้ำ",
+                   "dx":  10,
+                   "dy":  12
+               },
+    "chill":  {
+                  "lat":  14.6679127,
+                  "lng":  101.3957701,
+                  "label":  "🏨 Chill Hotel",
+                  "dx":  -12,
+                  "dy":  4,
+                  "anchor":  "end"
+              },
+    "trot":  {
+                 "lat":  14.639667,
+                 "lng":  101.4604311,
+                 "label":  "Trot Cafe"
+             },
+    "suankrua":  {
+                     "lat":  14.7051914,
+                     "lng":  101.4119722,
+                     "label":  "สวนครัว",
+                     "dx":  10,
+                     "dy":  -6
+                 },
+    "somboon":  {
+                    "lat":  14.6992269,
+                    "lng":  101.4080005,
+                    "label":  "นมสมบูรณ์",
+                    "dx":  -10,
+                    "dy":  -6,
+                    "anchor":  "end"
+                },
+    "pana":  {
+                 "lat":  14.5321928,
+                 "lng":  101.3703561,
+                 "label":  "PANA Backyard",
+                 "dx":  -10,
+                 "dy":  4,
+                 "anchor":  "end"
+             },
+    "yungkhao":  {
+                     "lat":  14.6308198,
+                     "lng":  101.4107619,
+                     "label":  "ยุ้งข้าว"
+                 },
+    "bucolic":  {
+                    "lat":  14.5136365,
+                    "lng":  101.4499219,
+                    "label":  "Bucolic"
+                },
+    "midwinter":  {
+                      "lat":  14.6170708,
+                      "lng":  101.4069015,
+                      "label":  "🏰 Midwinter + Market",
+                      "dx":  -10,
+                      "anchor":  "end",
+                      "dy":  "-6"
+                  },
+    "mallorka":  {
+                     "lat":  14.5547546,
+                     "lng":  101.4195933,
+                     "label":  "Mallorka",
+                     "dx":  10,
+                     "dy":  10
+                 },
+    "saisook":  {
+                    "lat":  14.5344317,
+                    "lng":  101.3842557,
+                    "label":  "ไทรสุก",
+                    "dx":  10,
+                    "dy":  14
+                },
+    "umm":  {
+                "lat":  14.6547661,
+                "lng":  101.3485289,
+                "label":  "🥛 อืมม!..มิลค์ → กทม.",
+                "dx":  -10,
+                "dy":  4,
+                "anchor":  "end"
+            },
+    "silver":  {
+                   "lat":  14.5584577,
+                   "lng":  101.4072576,
+                   "label":  "Silver Cafe",
+                   "dx":  "-12",
+                   "anchor":  "end",
+                   "dy":  0
+               }
+}

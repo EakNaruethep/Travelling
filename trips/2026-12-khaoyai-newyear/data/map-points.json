@@ -137,5 +137,18 @@
         "lat": 14.511499,
         "lng": 101.438895,
         "label": "Mitra.khaoyai"
+    },
+    "hokkaido": {
+        "lat": 14.5424272,
+        "lng": 101.4069224,
+        "label": "🌷 Hokkaido"
+    },
+    "bountiful": {
+        "lat": 14.4723309,
+        "lng": 101.6262381,
+        "label": "🐑 Bountiful Farm",
+        "dx": -10,
+        "dy": 4,
+        "anchor": "end"
     }
 }

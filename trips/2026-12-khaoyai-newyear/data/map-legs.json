@@ -1,17 +1,17 @@
 [
     {
         "day": "วันที่ 1 (30 ธ.ค.)",
-        "a": "farmvillage",
-        "b": "banmai",
-        "km": 11.7,
+        "a": "banmai",
+        "b": "farmvillage",
+        "km": 11.8,
         "min": 15
     },
     {
         "day": "วันที่ 1 (30 ธ.ค.)",
-        "a": "banmai",
+        "a": "farmvillage",
         "b": "chill",
-        "km": 4.3,
-        "min": 6
+        "km": 9.4,
+        "min": 11
     },
     {
         "day": "วันที่ 1 (30 ธ.ค.)",

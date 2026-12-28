@@ -1,1 +1,12 @@
-[{"name":"วันที่ 3 (1 ม.ค.)","color":"#6fb3f2","route":["chill","bucolic","saisook","umm"]}]
+[
+    {
+        "name": "วันที่ 3 (1 ม.ค.)",
+        "color": "#6fb3f2",
+        "route": [
+            "chill",
+            "taraem",
+            "raleuk",
+            "kluay"
+        ]
+    }
+]

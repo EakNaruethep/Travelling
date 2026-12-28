@@ -2,22 +2,22 @@
     {
         "day": "วันที่ 3 (1 ม.ค.)",
         "a": "chill",
-        "b": "bucolic",
-        "km": 23.6,
-        "min": 33
+        "b": "taraem",
+        "km": 9.9,
+        "min": 16
     },
     {
         "day": "วันที่ 3 (1 ม.ค.)",
-        "a": "bucolic",
-        "b": "saisook",
-        "km": 9.2,
-        "min": 13
+        "a": "taraem",
+        "b": "raleuk",
+        "km": 16.5,
+        "min": 24
     },
     {
         "day": "วันที่ 3 (1 ม.ค.)",
-        "a": "saisook",
-        "b": "umm",
-        "km": 23.5,
-        "min": 26
+        "a": "raleuk",
+        "b": "kluay",
+        "km": 4.5,
+        "min": 5
     }
 ]

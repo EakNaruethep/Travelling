@@ -1,1 +1,13 @@
-[{"name":"วันที่ 2 (31 ธ.ค.)","color":"#f0a35e","route":["chill","silver","pana","yungkhao","chill","midwinter"]}]
+[
+    {
+        "name": "วันที่ 2 (31 ธ.ค.)",
+        "color": "#f0a35e",
+        "route": [
+            "chill",
+            "bambat",
+            "yungkhao",
+            "chill",
+            "midwinter"
+        ]
+    }
+]

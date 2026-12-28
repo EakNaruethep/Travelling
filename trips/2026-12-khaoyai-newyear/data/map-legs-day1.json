@@ -2,29 +2,22 @@
     {
         "day": "วันที่ 1 (30 ธ.ค.)",
         "a": "banmai",
-        "b": "farmvillage",
-        "km": 11.8,
-        "min": 15
-    },
-    {
-        "day": "วันที่ 1 (30 ธ.ค.)",
-        "a": "farmvillage",
         "b": "chill",
-        "km": 9.4,
-        "min": 11
+        "km": 4.3,
+        "min": 6
     },
     {
         "day": "วันที่ 1 (30 ธ.ค.)",
         "a": "chill",
-        "b": "trot",
-        "km": 13.0,
-        "min": 16
+        "b": "lecino",
+        "km": 7.6,
+        "min": 13
     },
     {
         "day": "วันที่ 1 (30 ธ.ค.)",
-        "a": "trot",
+        "a": "lecino",
         "b": "suankrua",
-        "km": 13.2,
+        "km": 11.5,
         "min": 17
     },
     {

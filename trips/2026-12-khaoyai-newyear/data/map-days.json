@@ -4,9 +4,8 @@
         "color": "#7cc493",
         "route": [
             "banmai",
-            "farmvillage",
             "chill",
-            "trot",
+            "lecino",
             "suankrua",
             "chill",
             "somboon"
@@ -17,8 +16,7 @@
         "color": "#f0a35e",
         "route": [
             "chill",
-            "silver",
-            "pana",
+            "bambat",
             "yungkhao",
             "chill",
             "midwinter"
@@ -29,9 +27,9 @@
         "color": "#6fb3f2",
         "route": [
             "chill",
-            "bucolic",
-            "saisook",
-            "umm"
+            "taraem",
+            "raleuk",
+            "kluay"
         ]
     }
 ]

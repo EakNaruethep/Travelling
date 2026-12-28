@@ -88,6 +88,7 @@ for n in range(1, min(len(parts), len(days)+1)):
 html = '<div class="dayrow">'.join(parts)
 def pics(m):
     k, t = m.group(1), m.group(2)
+    if not photos.get(k): return f'<div class="pics k-{k}" style="display:none"></div>'
     return f'<div class="pics k-{k}"><div class="pt">📷 {t}</div>' + ''.join(f'<img alt="{t}" src="{u}">' for u in photos[k]) + '</div>'
 html = re.sub(r'\{\{PICS:([a-z]+)\|([^}]+)\}\}', pics, html)
 html = html.replace('{{MAP}}', '<div style="margin:12px 0">' + allsvg + '</div>')
@@ -104,7 +105,8 @@ for n in (1, 2, 3):
     tot = 0.0
     for l in lg:
         tot += l['km']; s.append(f"<div class='leg'><span>{P[l['a']]['label']} → {P[l['b']]['label']}</span><span>{l['km']:g} กม. · ~{l['min']} นาที</span></div>")
-    if d['route'][-1] == 'umm': s.append(bkout)
+    if n == 3:
+        h = leg(d['route'][-1], 'home'); s.append(f"<div class='leg'><span>{P[d['route'][-1]]['label']} → 🏠 บ้าน (ประเวศ)</span><span>{h['km']:g} กม. · ~{h['min']//60} ชม. {h['min']%60} นาที (1 ม.ค. เผื่อ 3.5–4 ชม.)</span></div>")
     s.append(f"<div class='leg tot'><span>รวมขับในพื้นที่เขาใหญ่</span><span>{round(tot,1):g} กม.</span></div></div><small>เวลาขับตอนรถไม่ติด ช่วงปีใหม่เผื่อเพิ่ม 30–50%</small></div>")
     html = html.replace('{{DAYMAP:%d}}' % n, ''.join(s))
 css = ('  .legday{background:#121a16;border:1px solid #26332c;border-radius:10px;padding:8px 12px;margin:10px 0 6px}\n'

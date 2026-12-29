@@ -1,7 +1,7 @@
 [
     {
         "name": "วันที่ 1 (30 ธ.ค.)",
-        "color": "#7cc493",
+        "color": "#10b981",
         "route": [
             "banmai",
             "chill",
@@ -13,7 +13,7 @@
     },
     {
         "name": "วันที่ 2 (31 ธ.ค.)",
-        "color": "#f0a35e",
+        "color": "#f97316",
         "route": [
             "chill",
             "bucolic",
@@ -24,13 +24,12 @@
     },
     {
         "name": "วันที่ 3 (1 ม.ค.)",
-        "color": "#6fb3f2",
+        "color": "#6366f1",
         "route": [
             "chill",
             "hokkaido",
             "raleuk",
-            "kluay",
-            "umm"
+            "kluay"
         ]
     }
 ]

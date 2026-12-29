@@ -1,13 +1,12 @@
 [
     {
         "name": "วันที่ 3 (1 ม.ค.)",
-        "color": "#6fb3f2",
+        "color": "#6366f1",
         "route": [
             "chill",
             "hokkaido",
             "raleuk",
-            "kluay",
-            "umm"
+            "kluay"
         ]
     }
 ]

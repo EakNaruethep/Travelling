@@ -1,12 +1,12 @@
 [
     {
-        "name":  "วันที่ 3 (1 ม.ค.)",
-        "color":  "#6fb3f2",
-        "route":  [
-                      "chill",
-                      "mallorka",
-                      "saisook",
-                      "umm"
-                  ]
+        "name": "วันที่ 3 (1 ม.ค.)",
+        "color": "#5794f2",
+        "route": [
+            "chill",
+            "hokkaido",
+            "raleuk",
+            "kluay"
+        ]
     }
 ]

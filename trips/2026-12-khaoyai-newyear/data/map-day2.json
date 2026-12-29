@@ -1,15 +1,13 @@
 [
     {
-        "name":  "วันที่ 2 (31 ธ.ค.)",
-        "color":  "#f0a35e",
-        "route":  [
-                      "chill",
-                      "silver",
-                      "pana",
-                      "yungkhao",
-                      "bucolic",
-                      "chill",
-                      "midwinter"
-                  ]
+        "name": "วันที่ 2 (31 ธ.ค.)",
+        "color": "#ff9830",
+        "route": [
+            "chill",
+            "bucolic",
+            "yungkhao",
+            "chill",
+            "midwinter"
+        ]
     }
 ]

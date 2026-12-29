@@ -1,15 +1,14 @@
 [
     {
-        "name":  "วันที่ 1 (30 ธ.ค.)",
-        "color":  "#7cc493",
-        "route":  [
-                      "farmvillage",
-                      "banmai",
-                      "chill",
-                      "trot",
-                      "suankrua",
-                      "chill",
-                      "somboon"
-                  ]
+        "name": "วันที่ 1 (30 ธ.ค.)",
+        "color": "#73bf69",
+        "route": [
+            "banmai",
+            "chill",
+            "trot",
+            "suankrua",
+            "chill",
+            "somboon"
+        ]
     }
 ]
